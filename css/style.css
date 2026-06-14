@@ -19,10 +19,12 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
   color: var(--ink);
   background: var(--white);
-  line-height: 1.6;
+  line-height: 1.7142857143; /* match Talentnet body proportion */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 img { max-width: 100%; display: block; }
@@ -34,7 +36,7 @@ a { text-decoration: none; color: inherit; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   gap: 8px; padding: 13px 26px; border-radius: 999px;
-  font-weight: 600; font-size: 15px; cursor: pointer;
+  font-weight: 600; font-size: 15px; cursor: pointer; letter-spacing: .02em;
   border: 2px solid transparent; transition: .2s ease; white-space: nowrap;
 }
 .btn--primary { background: var(--blue); color: #fff; }
@@ -58,14 +60,9 @@ a { text-decoration: none; color: inherit; }
   backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
 }
 .header__inner { display: flex; align-items: center; gap: 24px; height: 72px; }
-.logo { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; }
-.logo__mark {
-  width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center;
-  background: linear-gradient(135deg, var(--purple), #8a4fe0); color: #fff;
-  font-weight: 800; font-size: 16px;
-}
-.logo__text strong { color: var(--purple); }
-.logo--light, .logo--light .logo__text { color: #fff; }
+.logo { display: inline-flex; align-items: center; }
+.logo__img { height: 32px; width: auto; display: block; }
+.footer .logo__img { height: 30px; }
 .nav { display: flex; gap: 28px; margin-left: auto; }
 .nav__link { font-weight: 500; color: var(--ink); position: relative; padding: 6px 0; }
 .nav__link::after {
@@ -91,7 +88,7 @@ a { text-decoration: none; color: inherit; }
   font-size: 13px; padding: 6px 14px; border-radius: 999px; box-shadow: var(--shadow);
   margin-bottom: 18px;
 }
-.hero__title { font-size: clamp(32px, 4.5vw, 52px); line-height: 1.12; font-weight: 800; letter-spacing: -.5px; }
+.hero__title { font-size: clamp(32px, 4.5vw, 52px); line-height: 1.18; font-weight: 800; letter-spacing: -.01em; }
 .hero__title span { color: var(--blue); }
 .hero__desc { font-size: 18px; color: var(--muted); margin: 20px 0 28px; max-width: 540px; }
 .hero__actions { display: flex; gap: 14px; flex-wrap: wrap; }
@@ -121,8 +118,8 @@ a { text-decoration: none; color: inherit; }
 /* Sections */
 .section { padding: 84px 0; }
 .section--alt { background: var(--blue-light); }
-.section__eyebrow { color: var(--blue); font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
-.section__title { font-size: clamp(26px, 3.5vw, 38px); font-weight: 800; margin: 8px 0 14px; letter-spacing: -.4px; }
+.section__eyebrow { color: var(--blue); font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: .08em; }
+.section__title { font-size: clamp(26px, 3.5vw, 38px); line-height: 1.21; font-weight: 800; margin: 8px 0 14px; letter-spacing: -.01em; }
 .section__lead { color: var(--muted); font-size: 17px; max-width: 600px; }
 .section__head { text-align: center; max-width: 700px; margin: 0 auto 50px; }
 .section__head .section__lead { margin: 0 auto; }
